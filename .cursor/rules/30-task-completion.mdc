@@ -1,0 +1,6 @@
+---
+description: Task 完了基準（デグレ無し / Format・Lint・Test / カバレッジ80%以上）
+alwaysApply: true
+---
+
+@docs/rules/task-completion.md

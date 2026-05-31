@@ -1,0 +1,26 @@
+{
+  "name": "@repo/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "node build.mjs",
+    "start": "node dist/server.js",
+    "openapi:gen": "tsx src/scripts/dump-openapi.ts > openapi.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/node-server": "*",
+    "@hono/zod-openapi": "*",
+    "hono": "*",
+    "zod": "*",
+    "@repo/shared": "*"
+  },
+  "devDependencies": {
+    "esbuild": "*",
+    "tsx": "*",
+    "typescript": "*",
+    "vitest": "*"
+  }
+}

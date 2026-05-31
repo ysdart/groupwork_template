@@ -1,0 +1,6 @@
+---
+description: 実装スタイル（既存コード尊重・重複禁止・Debug方針）
+alwaysApply: true
+---
+
+@docs/rules/coding.md

@@ -1,0 +1,6 @@
+---
+description: テスト方針（Kent Beck 準拠 TDD / npm run test を常時 green に）
+alwaysApply: true
+---
+
+@docs/rules/testing.md

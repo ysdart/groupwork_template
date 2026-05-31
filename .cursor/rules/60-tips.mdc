@@ -1,0 +1,6 @@
+---
+description: 実行コマンドのTips（CI/CD仕様統一 / Pager 不使用）
+alwaysApply: true
+---
+
+@docs/rules/tips.md

@@ -1,0 +1,45 @@
+# Cline に読ませない / 編集させないファイル
+# 構造は .claudeignore と同様
+
+# ===== Secrets =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+**/secrets/**
+**/credentials*
+
+# ===== 生成物 / キャッシュ =====
+node_modules/
+dist/
+build/
+out/
+.next/
+.vite/
+.turbo/
+coverage/
+playwright-report/
+test-results/
+.biome-cache/
+
+# ===== ログ =====
+*.log
+logs/
+
+# ===== バイナリ・大きなアセット =====
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# ===== 自動生成された OpenAPI 型 =====
+**/*.gen.ts
+**/openapi/*.gen.*

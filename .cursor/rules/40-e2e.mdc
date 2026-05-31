@@ -1,0 +1,10 @@
+---
+description: E2E テスト方針（Playwright + OpenAPI 連動）
+globs:
+  - "**/*.spec.ts"
+  - "**/*.e2e.ts"
+  - "playwright.config.ts"
+  - ".github/workflows/**"
+---
+
+@docs/rules/e2e.md

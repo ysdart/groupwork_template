@@ -1,0 +1,32 @@
+{
+  "name": "@repo/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "openapi:types": "openapi-typescript http://localhost:8787/doc -o src/api/schema.gen.ts"
+  },
+  "dependencies": {
+    "react": "*",
+    "react-dom": "*",
+    "openapi-fetch": "*",
+    "@repo/shared": "*"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "@types/react-dom": "*",
+    "@vitejs/plugin-react": "*",
+    "autoprefixer": "*",
+    "openapi-typescript": "*",
+    "postcss": "*",
+    "tailwindcss": "*",
+    "typescript": "*",
+    "vite": "*",
+    "vitest": "*",
+    "jsdom": "*"
+  }
+}

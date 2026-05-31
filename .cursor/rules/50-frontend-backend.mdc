@@ -1,0 +1,10 @@
+---
+description: フロントエンド/バックエンド連携（Zod スキーマ共有 + OpenAPI 自動生成）
+globs:
+  - "apps/api/**"
+  - "apps/web/**"
+  - "packages/shared/**"
+---
+
+@docs/rules/frontend-backend.md
+@docs/tooling/zod.md

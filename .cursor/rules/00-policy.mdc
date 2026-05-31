@@ -1,0 +1,9 @@
+---
+description: チーム共通ポリシー（セキュリティ・KISS・依存最小化・変更記録）
+alwaysApply: true
+---
+
+ルール本体は SSOT である `docs/rules/policy.md` を参照してください。
+重複維持を避けるため、内容はここに転載しません。
+
+@docs/rules/policy.md

@@ -1,0 +1,6 @@
+---
+description: Documentation ワークフロー（implementation-plan.md と save-implementation-plan）
+alwaysApply: true
+---
+
+@docs/rules/doc-workflow.md

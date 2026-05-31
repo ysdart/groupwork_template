@@ -1,0 +1,31 @@
+{
+  "name": "sample-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm -w apps/api run dev",
+    "dev:web": "npm -w apps/web run dev",
+    "build": "npm -w packages/shared run build && npm -w apps/api run build && npm -w apps/web run build",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "npm run format && npm run lint && npm run test && npm run coverage",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "e2e": "playwright test",
+    "e2e:install": "playwright install --with-deps",
+    "openapi:gen": "npm -w apps/api run openapi:gen",
+    "openapi:types": "npm -w apps/web run openapi:types"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "*",
+    "@playwright/test": "*",
+    "@vitest/coverage-v8": "*",
+    "concurrently": "*",
+    "typescript": "*",
+    "vitest": "*"
+  }
+}
